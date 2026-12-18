@@ -1,0 +1,81 @@
+{
+  "O Level": [
+    "Accounting",
+    "Add Maths",
+    "Biology",
+    "Business",
+    "Chemistry",
+    "Computer Science",
+    "Economics",
+    "English",
+    "Islamiyat",
+    "Maths",
+    "Pak Studies",
+    "Physics",
+    "Sociology",
+    "Urdu"
+  ],
+  "A Level": [
+    "Accounting",
+    "Biology",
+    "Business",
+    "Chemistry",
+    "Computer Science",
+    "Economics",
+    "Further Maths",
+    "General Paper",
+    "Maths",
+    "Physics",
+    "Psychology",
+    "Sociology",
+    "Urdu"
+  ],
+  "IGCSE": [
+    "Add Maths",
+    "Biology",
+    "Business",
+    "Chemistry",
+    "Computer Science",
+    "ESL",
+    "Economics",
+    "English",
+    "Maths",
+    "Physics",
+    "Urdu"
+  ],
+  "GCSE": [
+    "Biology",
+    "Chemistry",
+    "Combined Science",
+    "Computer Science",
+    "English Language",
+    "Maths",
+    "Physics",
+    "Urdu"
+  ],
+  "IB": [
+    "Biology",
+    "Business Management",
+    "Chemistry",
+    "Economics",
+    "English A",
+    "Maths AA",
+    "Maths AI",
+    "Physics"
+  ],
+  "Matric/FSc": [
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Mathematics",
+    "Computer Science",
+    "English"
+  ],
+  "SAT/AP": [
+    "SAT preparation",
+    "AP Calculus",
+    "AP Physics",
+    "AP Chemistry",
+    "AP Biology"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "curricula": [
+    [
+      "/o-level",
+      "O Level"
+    ],
+    [
+      "/a-level",
+      "A Level"
+    ],
+    [
+      "/igcse",
+      "IGCSE"
+    ],
+    [
+      "/gcse",
+      "GCSE"
+    ],
+    [
+      "/ks3",
+      "KS3 (Years 7–9)"
+    ],
+    [
+      "/ib",
+      "IB"
+    ],
+    [
+      "/matric",
+      "Matric (SSC)"
+    ],
+    [
+      "/fsc",
+      "FSc / Intermediate (HSSC)"
+    ],
+    [
+      "/cbse",
+      "CBSE"
+    ],
+    [
+      "/ap",
+      "AP"
+    ],
+    [
+      "/aice",
+      "AICE"
+    ],
+    [
+      "/ontario-high-school",
+      "Ontario high school"
+    ],
+    [
+      "/hsc",
+      "HSC"
+    ],
+    [
+      "/vce",
+      "VCE"
+    ],
+    [
+      "/university",
+      "University subjects"
+    ],
+    [
+      "/test-prep/sat",
+      "SAT prep"
+    ],
+    [
+      "/test-prep/ielts",
+      "IELTS prep"
+    ],
+    [
+      "/test-prep/ucat",
+      "UCAT prep"
+    ],
+    [
+      "/test-prep/mdcat",
+      "MDCAT prep"
+    ]
+  ],
+  "subjects": [
+    [
+      "/a-level/physics",
+      "A Level Physics"
+    ],
+    [
+      "/a-level/mathematics",
+      "A Level Maths"
+    ],
+    [
+      "/a-level/chemistry",
+      "A Level Chemistry"
+    ],
+    [
+      "/a-level/biology",
+      "A Level Biology"
+    ],
+    [
+      "/o-level/mathematics",
+      "O Level Maths"
+    ],
+    [
+      "/o-level/physics",
+      "O Level Physics"
+    ],
+    [
+      "/o-level/chemistry",
+      "O Level Chemistry"
+    ],
+    [
+      "/igcse/mathematics",
+      "IGCSE Maths"
+    ],
+    [
+      "/igcse/chemistry",
+      "IGCSE Chemistry"
+    ],
+    [
+      "/igcse/physics",
+      "IGCSE Physics"
+    ],
+    [
+      "/gcse/maths",
+      "GCSE Maths"
+    ],
+    [
+      "/ib/math-aa",
+      "IB Maths AA"
+    ]
+  ],
+  "countries": [
+    [
+      "/online-tuition/pakistan",
+      "Pakistan"
+    ],
+    [
+      "/online-tuition/uae",
+      "UAE"
+    ],
+    [
+      "/online-tuition/saudi-arabia",
+      "Saudi Arabia"
+    ],
+    [
+      "/online-tuition/qatar",
+      "Qatar"
+    ],
+    [
+      "/online-tuition/oman",
+      "Oman"
+    ],
+    [
+      "/online-tuition/kuwait",
+      "Kuwait"
+    ],
+    [
+      "/online-tuition/bahrain",
+      "Bahrain"
+    ],
+    [
+      "/online-tuition/egypt",
+      "Egypt"
+    ],
+    [
+      "/online-tuition/sri-lanka",
+      "Sri Lanka"
+    ],
+    [
+      "/online-tuition/maldives",
+      "Maldives"
+    ],
+    [
+      "/online-tuition/mauritius",
+      "Mauritius"
+    ],
+    [
+      "/online-tuition/uk",
+      "UK"
+    ],
+    [
+      "/online-tuition/canada",
+      "Canada"
+    ],
+    [
+      "/online-tuition/usa",
+      "USA"
+    ],
+    [
+      "/online-tuition/australia",
+      "Australia"
+    ],
+    [
+      "/online-tuition/uae/dubai",
+      "Dubai"
+    ],
+    [
+      "/online-tuition/uae/abu-dhabi",
+      "Abu Dhabi"
+    ],
+    [
+      "/online-tuition/saudi-arabia/riyadh",
+      "Riyadh"
+    ],
+    [
+      "/online-tuition/saudi-arabia/jeddah",
+      "Jeddah"
+    ],
+    [
+      "/online-tuition/qatar/doha",
+      "Doha"
+    ],
+    [
+      "/online-tuition/pakistan/karachi",
+      "Karachi"
+    ],
+    [
+      "/online-tuition/pakistan/lahore",
+      "Lahore"
+    ],
+    [
+      "/online-tuition/pakistan/islamabad",
+      "Islamabad"
+    ]
+  ]
+}

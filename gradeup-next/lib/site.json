@@ -1,0 +1,5 @@
+{
+  "htmlClass": "df1HAa_variable m-8Tyq_variable",
+  "headScript": "(function(){var d=document;d.documentElement.classList.add('js');function go(){var q='[data-reveal]:not(.is-in)';if(!('IntersectionObserver' in window)){d.querySelectorAll(q).forEach(function(e){e.classList.add('is-in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0.06});function scan(){d.querySelectorAll(q+':not([data-ro])').forEach(function(e){e.setAttribute('data-ro','');io.observe(e)})}scan();new MutationObserver(scan).observe(d.body,{childList:true,subtree:true})}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',go);else go()})();",
+  "portalBodyClass": "min-h-dvh bg-cream-50 pb-0 antialiased"
+}
